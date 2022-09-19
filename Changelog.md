@@ -1,6 +1,7 @@
 
 ## 0.1.0: 9th Sep 2022
-Initial preview release
+### [Download ZIP 14KB](https://www.dropbox.com/s/9kxxmvk1f9r3ali/GameMinder_v0-1-0.zip?dl=0)
+Initial preview release 
 * Scrollable list of games
 * Launchable games 
 * Minimized memory footprint when game launched (2KB stub)
