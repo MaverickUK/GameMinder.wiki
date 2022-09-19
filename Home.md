@@ -1,5 +1,7 @@
 ## GameMinder
-🎮 A lightweight DOS games launcher to let you easily find and launch your games
+🎮 A lightweight DOS games launcher to let you easily find and launch your games.
+
+Discussion about the development can be found in [Vogons](https://www.vogons.org/viewtopic.php?p=1100857)
 
 * [Change log](Changelog)
 * [Roadmap](Roadmap)
