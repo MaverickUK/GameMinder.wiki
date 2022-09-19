@@ -1,6 +1,7 @@
 What's currently being worked on for the next version and beyond
 
 ## 💚 Now (MVP)
+* Refactoring: Split code into separate files
 * Bug: Can't launch GM directly (e.g. c:\gmind\gamemind.exe
 * Bug: Scan path must have trailing backslash
 * Bug: Only works on C drive
