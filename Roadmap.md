@@ -1,10 +1,16 @@
 What's currently being worked on for the next version and beyond
 
 ## 💚 Now (MVP)
+* Bug: Can't launch GM directly (e.g. c:\gmind\gamemind.exe
+* Bug: Scan path must have trailing backslash
+* Bug: Only works on C drive
+* Bug: Can't use BAT files as executables, only EXES files
+* Filtering: Enter first X characters of game name to filter list
+* Custom columns configuration (Specify columns name/width in SETTINGS.TXT)
 * ASCII splash screen on exit
-* Fix major bugs
 
 ## 💙 Next
+* Popularity indicator in games list
 * Increase the max games limit from 100
 * Automatically load mouse driver, for games that require a mouse
 * Sort by play stats (Num of times, total play time)
@@ -12,7 +18,6 @@ What's currently being worked on for the next version and beyond
 * Config option: Default display mode on startup
 * Config option: Press key to continue, after game exists
 * Config option: Specify datetime formatting
-* Filtering: Enter first X characters of game name to filter list
 * Allow new games to be added in GameMinder
 * Edit existing games in GameMinder
 * Delete games from GameMinder
