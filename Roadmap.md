@@ -1,3 +1,5 @@
+What's currently being worked on for the next version and beyond
+
 ## 💚 Now (MVP)
 * ASCII splash screen on exit
 * Fix major bugs
